@@ -1,0 +1,6 @@
+paramiko
+boto3
+requests
+colorama
+rich
+urllib3
